@@ -10,7 +10,7 @@ What do we use your information for?
 We use your data (fertilizer data) in a calculation inside application only. Those data will be pushed into clipboard or local storage by user’s action only. 
 
 Do we disclose any information to outside parties? 
-No any personal or entered data by user will be sent to outside the device over the internet by this app.
+No personal or entered data by user will be sent to outside the device over the internet by this app.
 
 Advertising
 This application use Google AdMob, an advertising service provides by Google, Google AdMob uses various technologies to serve advertisement.
