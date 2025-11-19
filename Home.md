@@ -5,10 +5,13 @@ This Privacy Policy explains our policy regarding the collection and use of your
 •	 All kind of data you entered to this application will never be sent out from this application.
 •	Entered data and calculation results will be record to file on this machine by user’s decision only.
 •	Open files or save to file will be done by user action only. No automatic access to local storage, except a small data for application working condition. 
+
 What do we use your information for? 
 We use your data (fertilizer data) in a calculation inside application only. Those data will be pushed into clipboard or local storage by user’s action only. 
+
 Do we disclose any information to outside parties? 
 No any personal or entered data by user will be sent to outside the device over the internet by this app.
+
 Advertising
 This application use Google AdMob, an advertising service provides by Google, Google AdMob uses various technologies to serve advertisement.
 Data Collected by Google AdMod:
@@ -17,6 +20,7 @@ Data Collected by Google AdMod:
 •	IP Address: Used to estimate the general location of the device for ad targeting and fraud prevention.
 •	User Product Interaction: Information about your interactions with the application and the ads, such as app launch, taps, and video views.
 •	Diagnostic Information: Such as crash logs and performance data. 
+
 Purpose of Data Collection:
 This data is used by Google and its partners to:
 1.	Serve Personalized Ads based on your past activity and interests.
